@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+bin/
+obj/
+out/
+cmake-build-*/
+.cache/
+
+# Executables
+micro-dct
+micro-dct.exe
+*.o
+*.obj
+
+# Compression outputs
+output/
+izhod/
+*.bin
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+Thumbs.db
